@@ -1,0 +1,386 @@
+@font-face {
+    font-family: boda;
+    src: url(/project/fonts/uy.ttf);
+}
+@font-face {
+    font-family: boda1;
+    src: url(/project/fonts/uu.ttf);
+}
+@font-face {
+    font-family: boda2;
+    src: url(/project/fonts/up.ttf);
+}
+@font-face {
+    font-family: boda3;
+    src: url(/project/fonts/uo.ttf);
+}
+@font-face {
+    font-family: boda4;
+    src: url(/project/fonts/ui.ttf);
+}
+
+body {
+    background-color:  #283618;
+    /* height: 60vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center; */
+    /* justify-content: center; */
+    /* text-emphasis: center; */
+
+}
+
+#page {
+    height: 1600px;
+    width: 90%;
+    background-color: #686f4b;
+    margin: 0 auto ;
+    border: 1px solid black;
+}
+
+#header {
+    height: 230px;
+    width: 100%;
+    /* background-color: #b4ceb3; */
+    background-color: #dda15e;
+    
+}
+
+#logo {
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    float: right;
+    margin-top: 10px;
+    margin-right: 18px;
+    
+
+}
+
+#logo:hover {
+    box-shadow: 0 0 20px 10px #cb722c;
+    transition: 0.8s;
+}
+
+#name {
+    float: right;
+    margin-top: 113px;
+    margin-right: -108px;
+}
+
+#ads {
+    height: 100px;
+    width: 60%;
+    border: 1px solid black;
+    margin-top: 22px;
+    
+    
+
+}
+
+#tabs {
+    height: 90px;
+    width: 100%;
+     background-color: #fefae0;
+    margin-top: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#tabs:hover {
+    box-shadow: 0px 0px 20px 10px #283618;
+    transition: all 1s;
+}
+
+#fr1 {
+   margin-left: 460px;
+}
+
+ .tab {
+    list-style: none;
+    font-size: 58px;
+    float: left;
+    margin-left: 140px;
+    /* color:#0fb374; */
+    margin-top: 2px;
+    border-bottom: 10px solid #fefae0;
+}
+
+.tab:hover {
+    border-bottom: 10px solid #283618 ;
+    transition: all 1s;
+}
+
+.linkH {
+        font-family: cursive;
+        color: #0fb374;
+        text-decoration: none;
+    }
+
+    .linkH:hover {
+        color: #283618;
+    } 
+
+    #content {
+        height: 1070px;
+        width: 100%;
+        
+    }
+
+    .img1 {
+        height: 300px;
+        width: 300px;
+        margin-right: 20px;
+        border: 1px solid black;
+    }
+
+    .img1:hover {
+        height: 400px;
+        width: 400px;
+        transition: all .5s;
+    }
+
+    .container .card {
+        /* border: 1px solid black; */
+        display: inline;
+
+    }
+
+    .container{
+        float: left;
+        margin-top: 110px;
+        margin-left: 250px ;
+        margin-bottom: 50px;
+    }
+
+    .card {
+        transition: 0.5s ease;
+        cursor: pointer;
+    }
+
+    .container:hover > :not(:hover){
+        opacity: .3;
+    }
+
+    .card:hover {
+        transform: scale(1.1);
+    }
+
+    .cont{
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        height: 400px;
+        gap: 16px;
+        transition: 0.3s;
+    }
+
+    .cont li {
+        position: relative;
+        overflow: hidden;
+        flex: 0 0 80px;
+        border-radius: 50px;
+        cursor: pointer;
+        border-radius: 10px;
+        border: 1.2px solid #eee;
+        box-shadow: 5px 10px 15px rgba(0, 0, 0, 0.4),
+        -2px -5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .cont li img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        translate: -50% -50%;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .cont li, .cont li img{
+        transition: 0.3s;
+    }
+
+    .cont li .dis {
+        transition: 1.5s ease;
+    }
+
+    .cont span{
+        text-align: center;
+        width: 75%;
+
+    }
+
+    .cont h2 {
+        font-weight: 400;
+        font-size: 20px;
+        line-height: 4px;
+        margin-bottom: 3px;
+        white-space: nowrap;
+        color: blue;
+    }
+
+    .cont p {
+        color: chocolate;
+        font-size: 10px;
+        width: 100%;
+    }
+
+    .cont li .dis {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 1;
+        color: crimson;
+        padding: 15px;
+        background: linear-gradient(
+            0deg, rgb(0 0 0 / 70%) 10%
+            rgb(255 255 255 / 0%) 100% 
+            );
+            opacity: 0;
+            visibility: hidden;
+    }
+
+    .cont:hover {
+        gap: 0;
+    }
+
+    .cont li .dis span {
+        position: absolute;
+        z-index: 3;
+        left: 50%;
+        bottom: 0px;
+        translate: -50%;
+        scale: 0.85;
+        visibility: hidden;
+        opacity: 0;
+    }
+
+    .cont li:hover {
+        width: auto;
+        height: 500px;
+        flex: 0 1 300px;
+        scale: 1.1;
+        z-index: 10;
+        opacity: 1;
+    }
+
+    .cont li:hover .dis {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .cont li:hover span {
+        scale: 1;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .cont_2:has(.cont li:hover) .cont li:not(:hover) {
+    filter: blur(10px);
+    }
+    
+    #footer{
+        height: 290px;
+        width: 100%;
+        border-top: 10px solid #283618;
+    }
+
+    .fleft {
+        height: 100%;
+        width: 260px;
+        float: left;
+        border-right: 10px dashed olive;
+    }
+
+    .mar3y {
+        height: 260px;
+        width: 208px;
+        float: left;
+        box-shadow: -6px 7px 20px 2px black;
+        border-radius: 20px;
+        /* margin-left: 20px;
+        margin-bottom: 10px;
+        margin-top: 10px; */
+        margin: 10px 0 0 20px;
+    }
+
+    
+    .centeer {
+        height: 100%;
+        width: 1485px;
+        border: 2px solid black;
+        float: left;
+        }
+        
+    .fright {
+        height: 100%;
+        width: 260px;
+        float: right;
+        border-left: 10px dashed olive;
+    }
+    
+    .mar3y_1 {
+        height: 260px;
+        width: 208px;
+        float: right;
+        box-shadow: 6px 7px 20px 2px black;
+        border-radius: 20px;
+        margin-right: 20px;
+        margin-bottom: 10px;
+        margin: 10px 20px 0 0;
+
+    }
+
+    .info {
+        margin-left: 20px;
+    }
+
+    .fname {
+        float: left;
+        font-size: 40px;
+        display: inline;
+
+    }
+
+    .info p {
+        float: left;
+        font-size: 39px;
+        margin-top: 24px;
+        margin-left: 6px;
+        font-weight: bold;
+        font-family: boda3;
+    }
+
+    .info h2 {
+        float: left;
+        font-size: 40px;
+        margin-top: 80px;
+        margin-left: -520px;
+    }
+
+    #local {
+        margin-top: 78px;
+        margin-left: -397px;
+    }
+
+    #infor {
+        margin-top: 130px;
+        margin-left: -500px;
+    }
+
+    .info1 {
+        float: left;
+        font-size: 40px;
+        margin-top: 50px;
+        margin-left: 50px;
+    }
+
+    .info2 {
+        float: left;
+        font-size: 40px;
+        margin-top: -35px;
+        margin-left: 70px;
+    }

@@ -1,0 +1,190 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #020617, #0f172a);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  animation: slideDown 0.8s ease;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #38bdf8;
+  letter-spacing: 2px;
+}
+
+nav a {
+  margin-left: 25px;
+  text-decoration: none;
+  color: white;
+  position: relative;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #38bdf8;
+  left: 0;
+  bottom: -6px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* ===== About Section ===== */
+.about {
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+
+/* Card */
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  background: rgba(255,255,255,0.05);
+  padding: 25px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  transition: 0.5s;
+  animation: fadeUp 1s ease;
+}
+
+.card.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+/* ===== الصور ===== */
+.card img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 20px;
+  transition: 0.5s;
+  filter: brightness(0.8);
+}
+
+.card img:hover {
+  transform: scale(1.15) rotate(1deg);
+  filter: brightness(1);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.7);
+}
+
+/* ===== النص ===== */
+.text h2 {
+  margin-bottom: 15px;
+  color: #38bdf8;
+  font-size: 33px;
+}
+
+.text p {
+  line-height: 1.9;
+  color: #cbd5f5;
+  font-size: 24px;
+}
+
+/* العربي */
+.card.arabic {
+  flex-direction: row-reverse; 
+}
+
+.card .text {
+  text-align: right;
+  direction: rtl;
+}
+
+/* الإنجليزي */
+.card_english {
+  flex-direction: row; 
+}
+
+.card_english .text {
+  text-align: left;
+  direction: ltr;
+}
+
+/* ===== Animations ===== */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .card.reverse {
+    flex-direction: column;
+  }
+
+  .card img {
+    width: 90%;
+    height: auto;
+  }
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #94a3b8;
+  margin-top: 30px;
+}
